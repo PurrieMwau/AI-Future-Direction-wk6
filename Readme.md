@@ -11,15 +11,15 @@ Quantum AI uses quantum computing principles like superposition and entanglement
 
 Industries that benefit most:
 
-Finance (portfolio optimization, risk modeling)
+- Finance (portfolio optimization, risk modeling)
 
-Logistics and transportation (route planning, scheduling)
+- Logistics and transportation (route planning, scheduling)
 
-Energy (grid optimization, load balancing)
+- Energy (grid optimization, load balancing)
 
-Manufacturing and supply chain (inventory and production optimization)
+- Manufacturing and supply chain (inventory and production optimization)
 
-Drug discovery and materials science (molecular optimization)
+- Drug discovery and materials science (molecular optimization)
 
 TASK 2: AI‑Driven IoT Concept (Smart Agriculture)
 Sensors Needed
